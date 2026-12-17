@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#24352e">
+  <title>雨后青城山</title>
+  <link rel="stylesheet" href="vendor/generic/loading/loading.css">
+  <link rel="stylesheet" href="vendor/generic/first-person/first-person.css">
+  
+  
+  <link rel="stylesheet" href="styles/walk.css">
+  <link rel="stylesheet" href="styles/landscape.css">
+  <link rel="stylesheet" href="styles/trail-actions.css">
+  <link rel="stylesheet" href="styles/mountain-loading.css">
+</head>
+<body>
+  <main id="stage" aria-label="雨后青城山">
+    <canvas id="view" aria-label="第一人称山路，长按画面或鼠标左键沿路前进，松开停止，拖动环顾"></canvas>
+  </main>
+  <aside id="tools" hidden></aside>
+  <section id="loading" data-page-title aria-label="正在准备山路">雨后青城山</section>
+  <script src="vendor/generic/loading/loading.js"></script>
+  <script src="src/ui/mountain-loading.js"></script>
+  <script src="src/app/modules.js"></script>
+  <script src="src/player/walker.js"></script>
+  
+  
+  <script src="src/app/entry.js"></script>
+</body>
+</html>
