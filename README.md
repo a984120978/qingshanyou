@@ -56,14 +56,13 @@ python -m http.server 8000
 ## 配置
 
 - `config/process.json`：后期画面参数（曝光、Bloom、雾、饱和度、色调映射等）；`config/process-offline.js` 为 `file://` 下的默认值。
-- `config/toy.json`：B 站 Toy 配置，`authorMid` 为作者 UID，`coinVideo` 为投币跳转视频的链接。投币 / 关注解锁校验已移除（`src/platform/toy.js` 中 `TrailToy.check` 恒放行），这两个字段目前不生效。
 
 ## 目录结构
 
 ```
 青山游/
 ├─ index.html
-├─ config/                  后期参数与 Toy 配置
+├─ config/                  后期画面参数
 ├─ src/
 │  ├─ app/                  入口、模块加载、场景装配与主循环
 │  ├─ player/               行走控制、自动游览视角
@@ -71,8 +70,8 @@ python -m http.server 8000
 │  ├─ effects/              天气、雨雪、风、光照、野生动物与水生特效
 │  ├─ audio/                环境音、脚步、音乐与空间混音
 │  ├─ render/               天空、日光、距离雾、远山阴影
-│  ├─ ui/                   加载页、行走提示、天气 / 画质 / 效果设置、自动游览面板
-│  └─ platform/             B 站 Toy SDK 适配
+│  ├─ ui/                   加载页、行走提示、天气 / 画质 / 效果设置、自动游览按钮
+│  └─ platform/             B 站 Toy 容器适配（尺寸 / 横竖屏同步）
 ├─ styles/                  页面样式
 ├─ vendor/                  three.js 与通用模块（loading / first-person / post-processing）
 └─ docs/preview.png
